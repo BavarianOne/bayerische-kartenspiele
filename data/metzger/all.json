@@ -3089,6 +3089,48 @@
       "angebote": [
         {
           "typ": "Wochenangebote",
+          "gueltig": "30.11.2026 - 07.12.2026",
+          "produkte": [
+            {
+              "name": "„Tristlhof“ Schweineschnitzel",
+              "preis": "1,09 €/100g",
+              "desc": "Frisch vom Tristlhof und aus eigener Tierhaltung | zart und mager, ideal zum Kurzbraten"
+            },
+            {
+              "name": "frisches Kassler",
+              "preis": "1,09 €/100g",
+              "desc": "Frisch vom Tristlhof und aus eigener Tierhaltung | echt lecker, schön saftig"
+            },
+            {
+              "name": "Leberkäse",
+              "preis": "1,19 €/100g",
+              "desc": "Frisch aus „Stadler's Wurstküche“ | täglich frischgebacken"
+            },
+            {
+              "name": "Currywürste oder Käsegriller",
+              "preis": "1,19 €/100g",
+              "desc": "Frisch aus „Stadler's Wurstküche“ | frisch aus dem Rauch"
+            },
+            {
+              "name": "Fleischsalat",
+              "preis": "1,29 €/100g",
+              "desc": "Frisch aus „Stadler's Wurstküche“ | stets frisch gemacht"
+            },
+            {
+              "name": "🥩 Hackfleischtag (Montag)",
+              "preis": "4,98 €/500g",
+              "desc": "Tagesaktionen | mageres Schwein und Rind"
+            },
+            {
+              "name": "🥩 Haxentag (Samstag)",
+              "preis": "0,79 €/100g",
+              "desc": "Tagesaktionen | frisch und kross"
+            }
+          ],
+          "scraped_at": "2026-11-28T16:00:00.000000"
+        },
+        {
+          "typ": "Wochenangebote",
           "gueltig": "16.11.2026 - 21.11.2026",
           "produkte": [
             {
