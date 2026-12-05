@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-09-11T20:36:46.909198",
+  "scraped_at": "2026-12-05T11:26:05.086483",
   "source": "https://github.com/BavarianOne/bayerische-kartenspiele",
   "metzgereien": [
     {
@@ -3087,6 +3087,48 @@
       "website": "https://www.metzgerei-tristlhof.de/",
       "logo": null,
       "angebote": [
+        {
+          "typ": "Wochenangebote",
+          "gueltig": "07.12.2026 - 12.12.2026",
+          "produkte": [
+            {
+              "name": "Saftiger Schweinehals",
+              "preis": "0,99 €/100g",
+              "desc": "Frisch vom Tristlhof und aus eigener Tierhaltung | ohne Knochen im Stück"
+            },
+            {
+              "name": "Hähnchenbrust",
+              "preis": "1,49 €/100g",
+              "desc": "Frisch vom Tristlhof und aus eigener Tierhaltung | zart und eiweißreich"
+            },
+            {
+              "name": "Göttinger Blasenwurst oder kleine Bierkugel",
+              "preis": "1,29 €/100g",
+              "desc": "Frisch aus Stadler's Wurstküche | frisch aus der Räucherkammer"
+            },
+            {
+              "name": "Polnische oder Pfefferbeißer",
+              "preis": "1,39 €/100g",
+              "desc": "Frisch aus Stadler's Wurstküche | frisch aus dem Rauch"
+            },
+            {
+              "name": "Goldsteig Emmentaler",
+              "preis": "1,29 €/100g",
+              "desc": "Frisch aus Stadler's Wurstküche | echt bayerisch"
+            },
+            {
+              "name": "🥩 Hackfleischtag (Montag)",
+              "preis": "4,98 €/500g",
+              "desc": "Frisch aus Stadler's Wurstküche | mageres Schwein und Rind | Montag (Hackfleischtag)"
+            },
+            {
+              "name": "🥩 Haxentag (Samstag)",
+              "preis": "0,79 €/100g",
+              "desc": "Frisch aus Stadler's Wurstküche | frisch und kross | Samstag (Haxentag)"
+            }
+          ],
+          "scraped_at": "2026-12-05T11:26:05.086457"
+        },
         {
           "typ": "Wochenangebote",
           "gueltig": "30.11.2026 - 07.12.2026",
