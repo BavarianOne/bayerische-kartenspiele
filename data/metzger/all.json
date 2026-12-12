@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-05T11:26:05.086483",
+  "scraped_at": "2026-12-12T11:00:00.000000",
   "source": "https://github.com/BavarianOne/bayerische-kartenspiele",
   "metzgereien": [
     {
@@ -3087,6 +3087,48 @@
       "website": "https://www.metzgerei-tristlhof.de/",
       "logo": null,
       "angebote": [
+        {
+          "typ": "Wochenangebote",
+          "gueltig": "14.12.2026 - 19.12.2026",
+          "produkte": [
+            {
+              "name": "Schweine-Lendchen",
+              "preis": "1,09 €/100g",
+              "desc": "Frisch vom Tristlhof und aus eigener Tierhaltung | zart und mager"
+            },
+            {
+              "name": "Nackensteaks",
+              "preis": "1,09 €/100g",
+              "desc": "Frisch vom Tristlhof und aus eigener Tierhaltung | gewürzt oder natur"
+            },
+            {
+              "name": "Kochsalami alle Größen",
+              "preis": "1,39 €/100g",
+              "desc": "Frisch aus „Stadler's Wurstküche“"
+            },
+            {
+              "name": "„Stadler's“ Aufschnitt",
+              "preis": "1,39 €/100g",
+              "desc": "Frisch aus „Stadler's Wurstküche“ | gut gemischt, für jeden etwas dabei"
+            },
+            {
+              "name": "Bregenzer Bergkäse",
+              "preis": "1,69 €/100g",
+              "desc": "Frisch aus „Stadler's Wurstküche“ | 45% Fett i. TR. 6 Monate gereift aus der Sennerei Hittisau"
+            },
+            {
+              "name": "🥩 Hackfleischtag (Montag)",
+              "preis": "4,98 €/500g",
+              "desc": "Aktionstag | mageres Schwein und Rind"
+            },
+            {
+              "name": "🥩 Haxentag (Samstag)",
+              "preis": "0,79 €/100g",
+              "desc": "Aktionstag | frisch und kross"
+            }
+          ],
+          "scraped_at": "2026-12-12T11:00:00.000000"
+        },
         {
           "typ": "Wochenangebote",
           "gueltig": "07.12.2026 - 12.12.2026",
