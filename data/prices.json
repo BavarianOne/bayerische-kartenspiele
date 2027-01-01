@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2027-01-01T13:27:41.805660+00:00",
-  "workflowRunAt": "2027-01-01T13:27:41.805660+00:00",
+  "fetchedAt": "2027-01-01T20:58:38.999451+00:00",
+  "workflowRunAt": "2027-01-01T20:58:38.999451+00:00",
   "location": {
     "lat": "48.5763411758753",
     "lon": "12.1714786340021",
@@ -18,38 +18,6 @@
         "price": 2.239
       },
       {
-        "lat": "48.5519",
-        "lon": "12.1616",
-        "address": null,
-        "name": "Supermarkt-Tankstelle",
-        "radius": "60",
-        "price": 2.239
-      },
-      {
-        "lat": "48.586643",
-        "lon": "12.189711",
-        "address": null,
-        "name": "Shell",
-        "radius": "60",
-        "price": 2.259
-      },
-      {
-        "lat": "48.542111332336",
-        "lon": "12.13959734008",
-        "address": null,
-        "name": "AGIP ENI",
-        "radius": "60",
-        "price": 2.259
-      },
-      {
-        "lat": "48.55575",
-        "lon": "12.1376",
-        "address": null,
-        "name": "Shell",
-        "radius": "60",
-        "price": 2.259
-      },
-      {
         "lat": "48.546949",
         "lon": "12.112422",
         "address": null,
@@ -58,10 +26,10 @@
         "price": 2.259
       },
       {
-        "lat": "48.613932",
-        "lon": "12.219227",
+        "lat": "48.547993",
+        "lon": "12.13178",
         "address": null,
-        "name": "Shell",
+        "name": "TotalEnergies",
         "radius": "60",
         "price": 2.259
       },
@@ -74,10 +42,26 @@
         "price": 2.259
       },
       {
-        "lat": "48.540893",
-        "lon": "12.141405",
+        "lat": "48.586643",
+        "lon": "12.189711",
+        "address": null,
+        "name": "Shell",
+        "radius": "60",
+        "price": 2.259
+      },
+      {
+        "lat": "48.548382",
+        "lon": "12.147233",
         "address": null,
         "name": "ESSO",
+        "radius": "60",
+        "price": 2.259
+      },
+      {
+        "lat": "48.55575",
+        "lon": "12.1376",
+        "address": null,
+        "name": "Shell",
         "radius": "60",
         "price": 2.259
       },
@@ -90,8 +74,16 @@
         "price": 2.259
       },
       {
-        "lat": "48.548382",
-        "lon": "12.147233",
+        "lat": "48.542111332336",
+        "lon": "12.13959734008",
+        "address": null,
+        "name": "AGIP ENI",
+        "radius": "60",
+        "price": 2.259
+      },
+      {
+        "lat": "48.540893",
+        "lon": "12.141405",
         "address": null,
         "name": "ESSO",
         "radius": "60",
@@ -103,7 +95,7 @@
         "address": null,
         "name": "ARAL",
         "radius": "60",
-        "price": 2.379
+        "price": 2.329
       },
       {
         "lat": "48.558857",
@@ -111,50 +103,26 @@
         "address": null,
         "name": "Sprint",
         "radius": "60",
-        "price": 2.379
+        "price": 2.329
       },
-      {
-        "lat": "48.547993",
-        "lon": "12.13178",
-        "address": null,
-        "name": "TotalEnergies",
-        "radius": "60",
-        "price": 2.379
-      }
-    ],
-    "e10": [
       {
         "lat": "48.5519",
         "lon": "12.1616",
         "address": null,
         "name": "Supermarkt-Tankstelle",
         "radius": "60",
-        "price": 1.969
+        "price": null
       },
       {
-        "lat": "48.586643",
-        "lon": "12.189711",
+        "lat": "48.613932",
+        "lon": "12.219227",
         "address": null,
         "name": "Shell",
         "radius": "60",
-        "price": 1.989
-      },
-      {
-        "lat": "48.542111332336",
-        "lon": "12.13959734008",
-        "address": null,
-        "name": "AGIP ENI",
-        "radius": "60",
-        "price": 1.989
-      },
-      {
-        "lat": "48.55575",
-        "lon": "12.1376",
-        "address": null,
-        "name": "Shell",
-        "radius": "60",
-        "price": 1.989
-      },
+        "price": null
+      }
+    ],
+    "e10": [
       {
         "lat": "48.546949",
         "lon": "12.112422",
@@ -164,10 +132,10 @@
         "price": 1.989
       },
       {
-        "lat": "48.613932",
-        "lon": "12.219227",
+        "lat": "48.547993",
+        "lon": "12.13178",
         "address": null,
-        "name": "Shell",
+        "name": "TotalEnergies",
         "radius": "60",
         "price": 1.989
       },
@@ -180,8 +148,8 @@
         "price": 1.989
       },
       {
-        "lat": "48.540893",
-        "lon": "12.141405",
+        "lat": "48.548382",
+        "lon": "12.147233",
         "address": null,
         "name": "ESSO",
         "radius": "60",
@@ -196,12 +164,36 @@
         "price": 1.989
       },
       {
-        "lat": "48.548382",
-        "lon": "12.147233",
+        "lat": "48.542111332336",
+        "lon": "12.13959734008",
+        "address": null,
+        "name": "AGIP ENI",
+        "radius": "60",
+        "price": 1.989
+      },
+      {
+        "lat": "48.540893",
+        "lon": "12.141405",
         "address": null,
         "name": "ESSO",
         "radius": "60",
         "price": 1.989
+      },
+      {
+        "lat": "48.586643",
+        "lon": "12.189711",
+        "address": null,
+        "name": "Shell",
+        "radius": "60",
+        "price": 1.999
+      },
+      {
+        "lat": "48.55575",
+        "lon": "12.1376",
+        "address": null,
+        "name": "Shell",
+        "radius": "60",
+        "price": 1.999
       },
       {
         "lat": "48.54391202",
@@ -212,20 +204,12 @@
         "price": 1.999
       },
       {
-        "lat": "48.547993",
-        "lon": "12.13178",
-        "address": null,
-        "name": "TotalEnergies",
-        "radius": "60",
-        "price": 2.059
-      },
-      {
         "lat": "48.558857",
         "lon": "12.1654835",
         "address": null,
         "name": "Sprint",
         "radius": "60",
-        "price": 2.159
+        "price": 2.109
       },
       {
         "lat": "48.546207",
@@ -233,7 +217,23 @@
         "address": null,
         "name": "ARAL",
         "radius": "60",
-        "price": 2.169
+        "price": 2.119
+      },
+      {
+        "lat": "48.5519",
+        "lon": "12.1616",
+        "address": null,
+        "name": "Supermarkt-Tankstelle",
+        "radius": "60",
+        "price": null
+      },
+      {
+        "lat": "48.613932",
+        "lon": "12.219227",
+        "address": null,
+        "name": "Shell",
+        "radius": "60",
+        "price": null
       }
     ],
     "e5": [
@@ -246,38 +246,6 @@
         "price": 2.029
       },
       {
-        "lat": "48.5519",
-        "lon": "12.1616",
-        "address": null,
-        "name": "Supermarkt-Tankstelle",
-        "radius": "60",
-        "price": 2.029
-      },
-      {
-        "lat": "48.586643",
-        "lon": "12.189711",
-        "address": null,
-        "name": "Shell",
-        "radius": "60",
-        "price": 2.049
-      },
-      {
-        "lat": "48.542111332336",
-        "lon": "12.13959734008",
-        "address": null,
-        "name": "AGIP ENI",
-        "radius": "60",
-        "price": 2.049
-      },
-      {
-        "lat": "48.55575",
-        "lon": "12.1376",
-        "address": null,
-        "name": "Shell",
-        "radius": "60",
-        "price": 2.049
-      },
-      {
         "lat": "48.546949",
         "lon": "12.112422",
         "address": null,
@@ -286,32 +254,16 @@
         "price": 2.049
       },
       {
-        "lat": "48.613932",
-        "lon": "12.219227",
+        "lat": "48.547993",
+        "lon": "12.13178",
         "address": null,
-        "name": "Shell",
+        "name": "TotalEnergies",
         "radius": "60",
         "price": 2.049
       },
       {
         "lat": "48.556646",
         "lon": "12.153395",
-        "address": null,
-        "name": "ESSO",
-        "radius": "60",
-        "price": 2.049
-      },
-      {
-        "lat": "48.540893",
-        "lon": "12.141405",
-        "address": null,
-        "name": "ESSO",
-        "radius": "60",
-        "price": 2.049
-      },
-      {
-        "lat": "48.55888",
-        "lon": "12.166602",
         "address": null,
         "name": "ESSO",
         "radius": "60",
@@ -326,12 +278,44 @@
         "price": 2.049
       },
       {
-        "lat": "48.547993",
-        "lon": "12.13178",
+        "lat": "48.55888",
+        "lon": "12.166602",
         "address": null,
-        "name": "TotalEnergies",
+        "name": "ESSO",
         "radius": "60",
-        "price": 2.119
+        "price": 2.049
+      },
+      {
+        "lat": "48.542111332336",
+        "lon": "12.13959734008",
+        "address": null,
+        "name": "AGIP ENI",
+        "radius": "60",
+        "price": 2.049
+      },
+      {
+        "lat": "48.540893",
+        "lon": "12.141405",
+        "address": null,
+        "name": "ESSO",
+        "radius": "60",
+        "price": 2.049
+      },
+      {
+        "lat": "48.586643",
+        "lon": "12.189711",
+        "address": null,
+        "name": "Shell",
+        "radius": "60",
+        "price": 2.059
+      },
+      {
+        "lat": "48.55575",
+        "lon": "12.1376",
+        "address": null,
+        "name": "Shell",
+        "radius": "60",
+        "price": 2.059
       },
       {
         "lat": "48.558857",
@@ -339,7 +323,7 @@
         "address": null,
         "name": "Sprint",
         "radius": "60",
-        "price": 2.219
+        "price": 2.169
       },
       {
         "lat": "48.546207",
@@ -347,7 +331,23 @@
         "address": null,
         "name": "ARAL",
         "radius": "60",
-        "price": 2.229
+        "price": 2.179
+      },
+      {
+        "lat": "48.5519",
+        "lon": "12.1616",
+        "address": null,
+        "name": "Supermarkt-Tankstelle",
+        "radius": "60",
+        "price": null
+      },
+      {
+        "lat": "48.613932",
+        "lon": "12.219227",
+        "address": null,
+        "name": "Shell",
+        "radius": "60",
+        "price": null
       }
     ]
   }
